@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    {{> head}}
+  </head>
+  <body>
+    <span style="display:none;">{{PREHEADER}}</span>
+    <table role="presentation" class="wrapper">
+      <tr>
+        <td align="center">
+          <table role="presentation" class="main" role="presentation">
+            <tr><td>{{> header}}</td></tr>
+            <tr>
+              <td style="padding: 24px 32px;">
+                <h1 style="margin:0 0 12px;">Accessibility + Localization lab</h1>
+                <p style="margin:0 0 12px;">We combine <abbr title="Assistive Technology">AT</abbr>-friendly markup with translation stress tests.</p>
+                <table role="presentation" width="100%" aria-labelledby="localizationPanel" style="border:1px solid #e2e8f0;">
+                  <tr>
+                    <td style="padding: 16px;">
+                      <h2 id="localizationPanel" style="margin: 0 0 12px;">Long string scenario</h2>
+                      <p lang="de" style="margin:0 0 8px;">
+                        Unsere datengesteuerte KI-Kampagne verlängert sich absichtlich, um Umbrüche zu prüfen.
+                      </p>
+                      <p lang="ar" dir="rtl" style="margin:0;">
+                        نحن نضيف المزيد من النص للتأكد من أن التخطيطات تتعامل مع الأحرف الثنائية الاتجاه.
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+                <p style="margin: 16px 0 0;">Token example: {{FIRST_NAME}}, {{PLAN_NAME}} — braces remain so CRM merges later.</p>
+                <figure style="margin:16px 0 0;">
+                  <img src="https://dummyimage.com/560x180/ffffff/1a202c&text=Chart" alt="Bar chart preview" width="560" height="180" style="display:block; width:100%;" />
+                  <figcaption style="font-size:12px; color:#718096;">Caption ensures context if the image blocks.</figcaption>
+                </figure>
+              </td>
+            </tr>
+            <tr><td>{{> footer}}</td></tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

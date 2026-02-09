@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    {{> head}}
+  </head>
+  <body>
+    <span style="display:none;">{{PREHEADER}}</span>
+    <table role="presentation" class="wrapper">
+      <tr>
+        <td align="center">
+          <table role="presentation" class="main">
+            <tr><td>{{> header}}</td></tr>
+            <tr>
+              <td style="padding: 24px 32px;">
+                <h1 style="margin:0 0 12px;">Outlook spacing clinic</h1>
+                <p style="margin:0 0 12px;">Below we intentionally stack <code>&lt;p&gt;</code> tags and show how conditional comments patch the gaps.</p>
+                <table role="presentation" width="100%" style="border:1px solid #e2e8f0;">
+                  <tr>
+                    <td style="padding: 16px;">
+                      <p style="margin:0;">Paragraph 01</p>
+                      <p style="margin:0;">Paragraph 02</p>
+                      <!--[if mso]>
+                        <table role="presentation" width="100%">
+                          <tr><td style="font-size:0; line-height:0;">&nbsp;</td></tr>
+                        </table>
+                      <![endif]-->
+                      <p style="margin:0;">Paragraph 03 (Word respects our shim).</p>
+                    </td>
+                  </tr>
+                </table>
+                <p style="margin:16px 0 0;">To stop Outlook from adding mystery spacing after <code>&lt;br&gt;</code>, collapse them with the sanitization script.</p>
+              </td>
+            </tr>
+            <tr><td>{{> footer}}</td></tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

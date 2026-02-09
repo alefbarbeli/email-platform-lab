@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    {{> head}}
+    <style>
+      .card-bg {
+        background: #0f1115;
+        color: #f1f5ff;
+      }
+    </style>
+  </head>
+  <body>
+    <span style="display:none;">{{PREHEADER}}</span>
+    <table role="presentation" class="wrapper">
+      <tr>
+        <td align="center">
+          <table role="presentation" class="main">
+            <tr><td>{{> header}}</td></tr>
+            <tr>
+              <td style="padding: 0 32px 32px;">
+                <img src="https://dummyimage.com/600x220/0f62fe/ffffff&text=Growth+Bundle" width="600" height="220" style="display:block; width:100%;" alt="Growth bundle" />
+                <p style="font-size: 14px; color:#a0aec0; margin:8px 0 0;">Use <code>display:block</code> to kill Gmail image gaps.</p>
+                <table role="presentation" width="100%" style="margin-top: 20px;">
+                  <tr>
+                    <td class="stack" width="50%" style="padding: 12px;">
+                      <table role="presentation" width="100%" class="card-bg">
+                        <tr><td style="padding: 16px;">
+                          <h3 style="margin:0 0 8px; color:#e6edff;">Automation Kit</h3>
+                          <p style="margin:0; color:#a4b1d8;">Designed to stay under 102KB even when merged.</p>
+                        </td></tr>
+                      </table>
+                    </td>
+                    <td class="stack" width="50%" style="padding: 12px;">
+                      <table role="presentation" width="100%" class="card-bg" bgcolor="#151821">
+                        <tr><td style="padding: 16px;">
+                          <h3 style="margin:0 0 8px; color:#e6edff;">Quality Gate</h3>
+                          <p style="margin:0; color:#a4b1d8;">Links directly to Preview Quality checklist inside the admin portal.</p>
+                        </td></tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+                <div style="margin-top: 24px;">
+                  {{> button}}
+                </div>
+              </td>
+            </tr>
+            <tr><td>{{> footer}}</td></tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

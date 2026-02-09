@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Growth Pulse Newsletter",
+    "category": "Newsletter",
+    "summary": "Two-column layout with safe stacking, bulletproof CTA, and Gmail clipping tips.",
+    "output": "newsletter.html",
+    "size": 6612
+  },
+  {
+    "title": "Password Reset / OTP",
+    "category": "Transactional",
+    "summary": "Time-boxed code, localization padding, and Outlook spacing guardrails.",
+    "output": "transactional-reset.html",
+    "size": 4843
+  },
+  {
+    "title": "Launch Promo",
+    "category": "Promo",
+    "summary": "Hero image with card stack, image gap fixes, and responsive columns.",
+    "output": "promo-cards.html",
+    "size": 5219
+  },
+  {
+    "title": "Outlook Spacing Clinic",
+    "category": "Corner Case",
+    "summary": "Demonstrates p/br spacing bugs and conditional padding fixes.",
+    "output": "corner-outlook-spacing.html",
+    "size": 3748
+  },
+  {
+    "title": "Dark Mode Resilience",
+    "category": "Corner Case",
+    "summary": "Safe color pairs for Apple Mail vs Gmail vs Outlook with logo swap.",
+    "output": "darkmode-strategies.html",
+    "size": 4012
+  },
+  {
+    "title": "Accessibility + Localization",
+    "category": "Corner Case",
+    "summary": "Long strings, RTL, semantic hints, and dynamic tokens for personalization.",
+    "output": "accessibility-localization.html",
+    "size": 4259
+  }
+]

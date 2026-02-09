@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    {{> head}}
+    <style>
+      .panel {
+        padding: 20px;
+        border-radius: 12px;
+        background: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        .panel {
+          background: #101522 !important;
+          color: #f8fbff !important;
+        }
+        .logo-dark {
+          display: block !important;
+        }
+        .logo-light {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <span style="display:none;">{{PREHEADER}}</span>
+    <table role="presentation" class="wrapper">
+      <tr>
+        <td align="center">
+          <table role="presentation" class="main">
+            <tr><td>{{> header}}</td></tr>
+            <tr>
+              <td style="padding: 24px 32px;">
+                <div class="panel">
+                  <img class="logo-light" src="https://dummyimage.com/160x32/0f62fe/ffffff&text=Kake" width="160" height="32" alt="Kake light" />
+                  <img class="logo-dark" src="https://dummyimage.com/160x32/ffffff/0f62fe&text=Kake" width="160" height="32" alt="Kake dark" style="display:none;" />
+                  <h2 style="margin: 16px 0 8px;">Dark mode resilience</h2>
+                  <ul style="margin:0; padding-left:18px; color:#4a5568;">
+                    <li>Duplicate background + bgcolor attributes.</li>
+                    <li>Pin logos with both dark + light variants.</li>
+                    <li>Use text colors ≥ 4.5:1 contrast.</li>
+                  </ul>
+                  <p style="margin: 16px 0 0;">Outlook desktop ignores <code>@media (prefers-color-scheme)</code>, so we add <code>mso</code> conditionals to freeze colors.</p>
+                </div>
+              </td>
+            </tr>
+            <tr><td>{{> footer}}</td></tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

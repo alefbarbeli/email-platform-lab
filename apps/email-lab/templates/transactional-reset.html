@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    {{> head}}
+    <style>
+      .code-box {
+        font-family: 'Courier New', monospace;
+        letter-spacing: 6px;
+        font-size: 28px;
+        padding: 16px;
+        border: 1px dashed #cbd5e0;
+        text-align: center;
+        background: #f7fafc;
+      }
+    </style>
+  </head>
+  <body>
+    <span style="display:none;">{{PREHEADER}}</span>
+    <table role="presentation" class="wrapper" width="100%">
+      <tr>
+        <td align="center">
+          <table role="presentation" class="main">
+            <tr>
+              <td>{{> header}}</td>
+            </tr>
+            <tr>
+              <td style="padding: 16px 32px;">
+                <p style="margin: 0 0 12px; color:#4a5568;">Someone requested a password reset. Use the code below within 10 minutes.</p>
+                <div class="code-box">{{OTP_CODE}}</div>
+                <p style="margin: 16px 0 0; font-size: 14px; color:#2d3748;">Long German sample: <strong>Passen Sie auf — dieser Code funktioniert nur einmal, also notieren Sie ihn nicht.</strong> We reserve extra padding so translations do not wrap under Outlook's forced widths.</p>
+                <p dir="rtl" style="margin: 12px 0 0; font-size: 14px;">مثال من اليمين إلى اليسار — نتأكد من أن الحقول تقرأ بشكل صحيح.</p>
+                <p style="margin: 16px 0 0; font-size: 12px; color:#718096;">Tip: This layout keeps <code>&lt;p&gt;</code> tags marginless so Word-based Outlook won't inject ghost spacing.</p>
+                <div style="margin-top: 24px;">
+                  {{> button}}
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                {{> footer}}
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
