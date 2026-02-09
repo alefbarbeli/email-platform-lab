@@ -1,0 +1,7 @@
+/node_modules/
+/apps/*/node_modules/
+/apps/email-lab/dist/
+/dist/
+/.vite/
+*.log
+.DS_Store
