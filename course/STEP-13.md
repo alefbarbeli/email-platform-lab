@@ -26,6 +26,7 @@ Having a visual sandbox lets PMs and designers align on structure before anyone 
 
 ## Commands to run
 ```bash
+git submodule update --init --recursive
 pnpm dev:builder
 pnpm --filter email-builder lint
 ```

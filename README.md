@@ -13,6 +13,7 @@ A self-contained “school” for production-grade HTML email engineering plus a
 ## Quick start
 
 ```bash
+git submodule update --init --recursive
 pnpm install
 pnpm dev           # runs email preview server, admin portal, and builder together
 pnpm dev:email     # only rebuild + serve email templates on :4178
@@ -24,6 +25,7 @@ pnpm build         # runs workspace builds (emails + portal)
 - Email previews live at `http://localhost:4178`. `dist/index.html` lists every template and shows the current payload size in KB to guard against Gmail clipping.
 - The admin portal boots at `http://localhost:4173` and pulls mock campaign data that links back to the email previews.
 - The drag-and-drop builder runs at `http://localhost:3000`, letting you compose new layouts visually before back-porting the HTML into the email lab.
+- If you cloned this repo fresh, re-run `git submodule update --init --recursive` whenever the email builder submodule moves forward so you get the newest blocks.
 
 ## Email Lab highlights
 - Component-like partials (`partials/*.html`) keep headers, buttons, and footers consistent. Tokens such as `{{CTA_URL}}` are hydrated per template.

@@ -1,0 +1,3 @@
+[submodule "apps/email-builder"]
+	path = apps/email-builder
+	url = git@github.com:alefbarbeli/v0-email-builder-mvp.git
