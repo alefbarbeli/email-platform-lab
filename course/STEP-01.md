@@ -1,17 +1,17 @@
 # STEP-01 – Monorepo bootstrap
 
 ## Goal
-Stand up the pnpm-based workspace so both the email lab and admin portal can live in one repo.
+Stand up the pnpm-based workspace so the email lab, admin portal, and future experiments (like the email builder) can live in one repo.
 
 ## What you will build
-- Root `package.json` with shared dev scripts (`dev`, `dev:email`, `dev:portal`, `build`, `test`).
+- Root `package.json` with shared dev scripts (`dev`, `dev:email`, `dev:portal`, `dev:builder`, `build`, `test`).
 - `pnpm-workspace.yaml` targeting `apps/*`.
 - `tsconfig.base.json` for shared TypeScript preferences.
-- Empty app directories for `email-lab` and `admin-portal`.
+- Empty app directories for `email-lab`, `admin-portal`, and a placeholder for `email-builder`.
 
 ## Acceptance criteria
 - `pnpm install` succeeds without warnings on macOS/Linux/Windows.
-- `pnpm dev:email` and `pnpm dev:portal` both fail gracefully (apps empty) instead of crashing pnpm.
+- `pnpm dev:email`, `pnpm dev:portal`, and `pnpm dev:builder` all fail gracefully (apps empty) instead of crashing pnpm.
 - Repository name is `email-platform-lab` and marked private.
 
 ## Why this matters in production

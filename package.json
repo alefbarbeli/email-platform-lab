@@ -4,9 +4,10 @@
   "private": true,
   "packageManager": "pnpm@8.15.0",
   "scripts": {
-    "dev": "concurrently -k \"pnpm --filter email-lab preview\" \"pnpm --filter admin-portal dev\"",
+    "dev": "concurrently -k \"pnpm --filter email-lab preview\" \"pnpm --filter admin-portal dev\" \"pnpm --filter email-builder dev\"",
     "dev:email": "pnpm --filter email-lab preview",
     "dev:portal": "pnpm --filter admin-portal dev",
+    "dev:builder": "pnpm --filter email-builder dev",
     "build": "pnpm -r build",
     "lint": "pnpm -r lint",
     "test": "pnpm -r test"

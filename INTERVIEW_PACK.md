@@ -25,3 +25,9 @@ Use these quick prompts when someone asks “Tell me about a gnarly email bug.�
 - Client(s): Internal growth managers using the mock Growth Admin Portal.
 - Fix: Role-based workflow with Zustand + shadcn dialogs; QA checklist references actual email templates (`course/STEP-11.md`, `apps/admin-portal/src`).
 - Validation: Vitest specs for permissions + UI walkthrough filmed with the local dev servers.
+
+## 5. Visual builder prototyping safety net
+- Issue: Designers iterated on new lifecycle layouts in Figma, but the HTML never matched the QA’d components.
+- Client(s): Content design + marketing partners who needed a “what you see is what you send” sandbox.
+- Fix: Dropped in the drag-and-drop builder (`course/STEP-13.md`, `apps/email-builder`) with JSON import/export so we can proof templates before handing them to ESP tooling.
+- Validation: Exported JSON loaded back into the canvas without layout drift, and dark-mode preview matched the static email lab reference.
