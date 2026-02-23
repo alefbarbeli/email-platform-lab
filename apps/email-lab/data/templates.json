@@ -6,10 +6,10 @@
     "file": "newsletter.html",
     "output": "newsletter.html",
     "tokens": {
-      "CTA_URL": "https://kake.dev/campaigns",
+      "CTA_URL": "https://mail.dev/campaigns",
       "CTA_LABEL": "Plan Growth Sprint",
-      "UNSUB_URL": "https://kake.dev/unsub",
-      "PREFERENCES_URL": "https://kake.dev/prefs",
+      "UNSUB_URL": "https://mail.dev/unsub",
+      "PREFERENCES_URL": "https://mail.dev/prefs",
       "PREHEADER": "Shipping updates, lifecycle lift notes, and QA wins."
     }
   },
@@ -20,10 +20,10 @@
     "file": "transactional-reset.html",
     "output": "transactional-reset.html",
     "tokens": {
-      "CTA_URL": "https://kake.dev/reset",
+      "CTA_URL": "https://mail.dev/reset",
       "CTA_LABEL": "Reset Password",
-      "UNSUB_URL": "https://kake.dev/security-center",
-      "PREFERENCES_URL": "https://kake.dev/security-center",
+      "UNSUB_URL": "https://mail.dev/security-center",
+      "PREFERENCES_URL": "https://mail.dev/security-center",
       "OTP_CODE": "482991",
       "PREHEADER": "Use this one-time code within 10 minutes."
     }
@@ -35,10 +35,10 @@
     "file": "promo-cards.html",
     "output": "promo-cards.html",
     "tokens": {
-      "CTA_URL": "https://kake.dev/launch",
+      "CTA_URL": "https://mail.dev/launch",
       "CTA_LABEL": "Unlock Bundle",
-      "UNSUB_URL": "https://kake.dev/unsub",
-      "PREFERENCES_URL": "https://kake.dev/prefs",
+      "UNSUB_URL": "https://mail.dev/unsub",
+      "PREFERENCES_URL": "https://mail.dev/prefs",
       "PREHEADER": "Bundle pricing for growth teams closing this week."
     }
   },
@@ -49,8 +49,8 @@
     "file": "corner-outlook-spacing.html",
     "output": "corner-outlook-spacing.html",
     "tokens": {
-      "UNSUB_URL": "https://kake.dev/unsub",
-      "PREFERENCES_URL": "https://kake.dev/prefs",
+      "UNSUB_URL": "https://mail.dev/unsub",
+      "PREFERENCES_URL": "https://mail.dev/prefs",
       "PREHEADER": "Reference snippet for <p> collapse issues."
     }
   },
@@ -61,8 +61,8 @@
     "file": "darkmode-strategies.html",
     "output": "darkmode-strategies.html",
     "tokens": {
-      "UNSUB_URL": "https://kake.dev/unsub",
-      "PREFERENCES_URL": "https://kake.dev/prefs",
+      "UNSUB_URL": "https://mail.dev/unsub",
+      "PREFERENCES_URL": "https://mail.dev/prefs",
       "PREHEADER": "Teach invert-resistant colors and safe logos."
     }
   },
@@ -73,8 +73,8 @@
     "file": "accessibility-localization.html",
     "output": "accessibility-localization.html",
     "tokens": {
-      "UNSUB_URL": "https://kake.dev/unsub",
-      "PREFERENCES_URL": "https://kake.dev/prefs",
+      "UNSUB_URL": "https://mail.dev/unsub",
+      "PREFERENCES_URL": "https://mail.dev/prefs",
       "PREHEADER": "Stress test alt text and translation overflow."
     }
   }
